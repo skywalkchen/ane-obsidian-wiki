@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basic Principles of Pharmacology — 麻醉學 Wiki</title>
+  <link rel="stylesheet" href="./assets/style.css?v=e64fff5a">
+</head>
+<body data-page="basic-principles-of-pharmacology">
+
+<div id="sidebar">
+  <div class="sidebar-header">
+    <div class="sidebar-brand"><a href="./index.html">🫀 麻醉學 Wiki</a></div>
+    <input type="text" id="search-input" placeholder="搜尋頁面…">
+  </div>
+  <div id="tag-panel"></div>
+  <nav id="page-nav"></nav>
+</div>
+
+<div id="main-wrap">
+  <div id="content">
+    <div class="page-meta"><span class="meta-type">concept</span><span class="meta-miller">Miller Ch. 16</span><span class="meta-tag">pharmacology</span><span class="meta-tag">miller-ch16</span></div>
+    <h1 id="basic-principles-of-pharmacology">Basic Principles of Pharmacology</h1>
+<div class="callout callout-info" style="background:#e8f5e9;border-left:4px solid #1b5e20"><div class="callout-title" style="color:#1b5e20"><span class="callout-icon">ℹ️</span> 背景</div><div class="callout-body"><p>麻醉實務幾乎都是<strong>多藥併用</strong>（鎮靜催眠藥＋鴉片＋肌鬆劑），因此藥物交互作用（drug interaction）的量化是給藥的核心。交互作用可依兩藥合併效果相對於各自相加的關係，分為<strong>相加、協同與拮抗</strong>三類。</p></div></div>
+<h2 id="fig-1627">藥物交互作用的三種型態（Fig 16.27）</h2>
+<p>以兩藥 X、Y 的<strong>效應室濃度（effect-site concentration, Ce）</strong>作等效線圖（isobologram），連接「單獨使用 X 達某一臨床終點所需濃度」與「單獨使用 Y 達同一終點所需濃度」兩端點，曲線形狀決定交互作用型態：</p>
+<table>
+<thead>
+<tr>
+<th>型態</th>
+<th>等效線形狀</th>
+<th>意義</th>
+<th>臨床例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>相加（Additive，Panel A）</strong></td>
+<td><strong>直線</strong></td>
+<td>合併效果等於兩藥效價按比例相加；1 + 1 = 2</td>
+<td>同類機轉藥物（兩種吸入麻醉藥、兩種苯二氮平）</td>
+</tr>
+<tr>
+<td><strong>協同（Synergistic，Panel B）</strong></td>
+<td><strong>向原點凹陷（concave，往左下彎）</strong></td>
+<td>合併效果<strong>大於</strong>相加；達同一終點所需劑量更低；1 + 1 &gt; 2</td>
+<td><strong>Propofol ＋ opioid</strong>、丙泊酚＋苯二氮平、吸入麻醉藥＋鴉片</td>
+</tr>
+<tr>
+<td><strong>拮抗（Antagonistic，Panel C）</strong></td>
+<td><strong>向外凸出（convex，往右上彎）</strong></td>
+<td>合併效果<strong>小於</strong>相加；需更高劑量；1 + 1 &lt; 2</td>
+<td>作用相反的藥物組合</td>
+</tr>
+</tbody>
+</table>
+<div class="callout callout-tip" style="background:#f1f8e9;border-left:4px solid #2e7d32"><div class="callout-title" style="color:#2e7d32"><span class="callout-icon">💡</span> 臨床珍珠</div><div class="callout-body"><p>麻醉中最重要的交互作用多為<strong>協同</strong>：鴉片類藥能大幅降低催眠藥（propofol、揮發性麻醉藥）達到無意識與抑制傷害反應所需的濃度/MAC。這是「平衡麻醉（balanced anesthesia）」以小劑量多藥取代單藥大劑量、減少副作用的藥理學基礎。</p></div></div>
+<h2 id="_1">與效應室模型的關係</h2>
+<p>交互作用以 <strong>Ce（效應室濃度）</strong> 而非血漿濃度作圖，因為臨床終點（意識喪失、無體動）由效應室濃度決定；效應室平衡動力學（t½keₒ、達峰時間）見 <a href="./intravenous-drug-delivery-systems.html" class="wiki-link">intravenous-drug-delivery-systems</a>，是將上述靜態等效線應用於實際滴定與 TCI 的橋樑。</p>
+<h2 id="_2">相關頁面</h2>
+<ul>
+<li><a href="./intravenous-anesthetics.html" class="wiki-link">intravenous-anesthetics</a> — propofol/BZD 等靜脈麻醉藥本體藥理</li>
+<li><a href="./intravenous-drug-delivery-systems.html" class="wiki-link">intravenous-drug-delivery-systems</a> — 效應室平衡、達峰效應時間、TCI</li>
+<li><a href="./opioid-receptor-pharmacology.html" class="wiki-link">opioid-receptor-pharmacology</a> — 鴉片與催眠藥協同、fentanyl 濃度—效應階層</li>
+<li><a href="./inhaled-anesthetics-properties.html" class="wiki-link">inhaled-anesthetics-properties</a> — MAC 與 MAC-sparing</li>
+</ul>
+    <div id="backlinks-section">
+      <div class="bl-header">🔗 Backlinks</div>
+      <div id="backlinks-list"></div>
+    </div>
+  </div>
+</div>
+
+<button id="graph-btn" title="顯示關聯圖">◎</button>
+<div id="graph-overlay" class="hidden">
+  <div id="graph-container">
+    <div id="graph-title">Knowledge Graph</div>
+    <button id="graph-close">✕</button>
+    <svg id="graph-svg"></svg>
+    <div id="graph-legend"></div>
+  </div>
+</div>
+
+<script>window.WIKI_V="e64fff5a";</script>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script src="./assets/wiki.js?v=e64fff5a"></script>
+<script src="./assets/search.js?v=e64fff5a"></script>
+</body>
+</html>

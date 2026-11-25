@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Patient Blood Management: Coagulation — 麻醉學 Wiki</title>
-  <link rel="stylesheet" href="./assets/style.css?v=02f67cbf">
+  <link rel="stylesheet" href="./assets/style.css?v=e64fff5a">
 </head>
 <body data-page="patient-blood-management-coagulation">
 
@@ -152,9 +152,63 @@ I（Fibrinogen） → Fibrin（Clot）
 </tbody>
 </table>
 <p>（詳見 image <code>raw/images/螢幕擷取畫面 2026-06-20 201809.png</code>、clipping <code>raw/clippings/Thrombolytic therapy.md</code>）</p>
+<h2 id="cryoprecipitate">冷凍沉澱品（Cryoprecipitate）的輸注適應症</h2>
+<p>Cryoprecipitate 富含 fibrinogen、factor VIII、von Willebrand factor（vWF）、factor XIII 與 fibronectin。非產科病人 fibrinogen &gt;150 mg/dL 時<strong>少有適應症</strong>。建議給予 cryoprecipitate 的情境：</p>
+<ol>
+<li>Fibrinogen 活性檢測顯示有<strong>纖維蛋白溶解（fibrinolysis）</strong>證據時。</li>
+<li>Fibrinogen <strong>&lt;80–100 mg/dL</strong> 且有過度出血者。</li>
+<li><strong>產科</strong>病人即使 fibrinogen &gt;150 mg/dL 仍有過度出血者。</li>
+<li>大量輸血且<strong>無法即時測得</strong> fibrinogen 濃度者。</li>
+<li>先天性 fibrinogen 缺乏（可能時會診血液科）。</li>
+<li>出血且 <strong>von Willebrand disease 第 1、2A 型</strong>對 desmopressin 或 vWF／factor VIII 濃縮劑無反應（或無法取得）者。</li>
+<li>出血且 <strong>vWD 第 2B、2M、2N、3 型</strong>對 vWF／factor VIII 濃縮劑無反應（或無法取得）者。</li>
+</ol>
+<h2 id="workup-and-initial-therapy-for-coagulopathy">凝血病的診療流程（Workup and Initial Therapy for Coagulopathy）</h2>
+<pre><div class="mermaid">flowchart TD
+    A[&quot;出血型態：傷口/靜脈處瀰漫滲血、黏膜出血 vs 局部瘀點/瘀斑&quot;] --&gt; B[&quot;排除外科止血不足&quot;]
+    B --&gt; C[&quot;矯正低體溫&quot;]
+    C --&gt; D[&quot;立即檢驗 PT、PTT、fibrinogen、血小板&quot;]
+    D --&gt; E[&quot;血小板下降或疑血小板功能異常&quot;]
+    D --&gt; F[&quot;PT/PTT 延長、血小板正常、fibrinogen 正常或升高&quot;]
+    D --&gt; G[&quot;PT/PTT 延長、血小板低、fibrinogen 下降&quot;]
+    E --&gt; E1[&quot;輸 5–10 單位血小板、考慮 DDAVP&quot;]
+    F --&gt; F1[&quot;新鮮冷凍血漿 FFP&quot;]
+    G --&gt; G1[&quot;Fibrin split products + cryoprecipitate + 血小板&quot;]
+    G1 --&gt; G2[&quot;進一步評估 DIC／纖維蛋白溶解&quot;]
+</div></pre>
+<h2 id="table-463">圍術期血栓栓塞風險分層（Table 46.3）</h2>
+<p>用於停用口服抗凝劑（如 VKA）時是否需<strong>橋接抗凝（bridging）</strong>的決策：</p>
+<table>
+<thead>
+<tr>
+<th>風險</th>
+<th>適應症</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>高（High）</strong></td>
+<td>機械性心臟瓣膜；風濕性瓣膜性心臟病；CHADS 分數 <strong>≥5</strong>；VTE 發生於 <strong>3 個月內</strong>，或停用 VKA 後曾有 VTE 病史</td>
+</tr>
+<tr>
+<td><strong>中（Moderate）</strong></td>
+<td>CHADS 分數 <strong>3 或 4</strong>；VTE 發生於 <strong>3–12 個月</strong>或曾復發；活動性癌症</td>
+</tr>
+<tr>
+<td><strong>低（Low）</strong></td>
+<td>CHADS 分數 <strong>0–2</strong>；VTE 距今 <strong>&gt;12 個月</strong>且無其他危險因子</td>
+</tr>
+</tbody>
+</table>
+<div class="callout callout-info" style="background:#e8f5e9;border-left:4px solid #1b5e20"><div class="callout-title" style="color:#1b5e20"><span class="callout-icon">ℹ️</span> 背景</div><div class="callout-body"><p>CHADS＝congestive heart failure、hypertension、age ≥75、diabetes mellitus、prior stroke；VKA＝vitamin K antagonists；VTE＝venous thromboembolism。神經軸麻醉與各抗血栓藥的置放／拔管時間間隔見 [[neuraxial-anesthesia-antithrombotic-timing]]。</p></div></div>
 <h2 id="_2">相關頁面</h2>
 <ul>
-<li><a href="./transfusion-complications.html" class="wiki-link">transfusion-complications</a> — TEG/ROTEM、MTP 1:1:1</li>
+<li>
+<p><a href="./herbal-medicines-perioperative.html" class="wiki-link">herbal-medicines-perioperative</a> — 草藥對止血的影響</p>
+</li>
+<li>
+<p><a href="./transfusion-complications.html" class="wiki-link">transfusion-complications</a> — TEG/ROTEM、MTP 1:1:1</p>
+</li>
 <li><a href="./blood-conservation.html" class="wiki-link">blood-conservation</a></li>
 <li><a href="./pediatric-patient-blood-management.html" class="wiki-link">pediatric-patient-blood-management</a> — 小兒止血血品決策（TAXI-CAB）</li>
 <li><a href="./neuraxial-anesthesia-antithrombotic-timing.html" class="wiki-link">neuraxial-anesthesia-antithrombotic-timing</a> — 抗凝/抗血小板藥物與椎管內麻醉時機</li>
@@ -179,9 +233,9 @@ I（Fibrinogen） → Fibrin（Clot）
   </div>
 </div>
 
-<script>window.WIKI_V="02f67cbf";</script>
+<script>window.WIKI_V="e64fff5a";</script>
 <script src="https://d3js.org/d3.v7.min.js"></script>
-<script src="./assets/wiki.js?v=02f67cbf"></script>
-<script src="./assets/search.js?v=02f67cbf"></script>
+<script src="./assets/wiki.js?v=e64fff5a"></script>
+<script src="./assets/search.js?v=e64fff5a"></script>
 </body>
 </html>

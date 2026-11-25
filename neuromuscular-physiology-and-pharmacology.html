@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Neuromuscular Physiology and Pharmacology — 麻醉學 Wiki</title>
-  <link rel="stylesheet" href="./assets/style.css?v=02f67cbf">
+  <link rel="stylesheet" href="./assets/style.css?v=e64fff5a">
 </head>
 <body data-page="neuromuscular-physiology-and-pharmacology">
 
@@ -52,6 +52,72 @@
 <p>突觸前 nicotinic 受體（主要為 <strong>α₃β₂</strong> 神經元亞型）由 ACh 活化，構成<strong>正回饋（positive-feedback）</strong>系統：在高頻刺激（如 tetanic stimulation）時，將 ACh 從儲備庫（reserve store）動員至可立即釋放庫（readily releasable store），以維持高需求下的 ACh 供應。</p>
 <div class="callout callout-tip" style="background:#f1f8e9;border-left:4px solid #2e7d32"><div class="callout-title" style="color:#2e7d32"><span class="callout-icon">💡</span> 臨床珍珠：Fade 現象的來源</div><div class="callout-body"><p>非去極化 NMBD 對突觸前 <strong>α₃β₂</strong> 受體具有親和力，會干擾此正回饋迴路 → 高頻刺激下 ACh 動員受阻 → 出現典型的 <strong>fade（衰減）</strong>現象（TOF fade、tetanic fade）。
 <strong>Succinylcholine（去極化藥）缺乏此親和力</strong>，故臨床劑量下<strong>不產生 fade</strong>——這是區分去極化與非去極化阻斷的關鍵電生理特徵。</p></div></div>
+<h2 id="snare-fig-113">神經傳遞物釋放與 SNARE 複合體（Fig 11.3）</h2>
+<p>ACh 由突觸囊泡（synaptic vesicle）釋放，係由一組統稱 <strong>SNARE 蛋白</strong>介導的膜融合與胞吐（exocytosis）過程：</p>
+<table>
+<thead>
+<tr>
+<th>蛋白</th>
+<th>位置／角色</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Synaptotagmin</strong></td>
+<td>囊泡上的<strong>神經元鈣離子感受器</strong>，偵測 Ca²⁺ 進入</td>
+</tr>
+<tr>
+<td><strong>Synaptobrevin（VAMP）</strong></td>
+<td>囊泡膜上的絲狀蛋白</td>
+</tr>
+<tr>
+<td><strong>Syntaxin + SNAP-25</strong></td>
+<td>神經末梢膜（nerve terminal membrane）上的 target-SNARE</td>
+</tr>
+</tbody>
+</table>
+<p>機制流程：</p>
+<ol>
+<li>去極化 → <strong>Ca²⁺ 內流</strong>，synaptotagmin 偵測之；synapsin 亦存於囊泡膜上。</li>
+<li>Synaptobrevin 展開，與 syntaxin／SNAP-25 形成<strong>三元複合體（ternary complex）</strong>。</li>
+<li>三元複合體將囊泡拉近神經膜的活性區（active zone）→ 膜融合、釋出 ACh；融合隨後解離，囊泡回收再利用。</li>
+</ol>
+<div class="callout callout-caution" style="background:#fbe9e7;border-left:4px solid #bf360c"><div class="callout-title" style="color:#bf360c"><span class="callout-icon">🚫</span> 肉毒桿菌毒素（Clostridial / botulinum toxin）</div><div class="callout-body"><p>毒素含<strong>重鏈（H_C）與輕鏈（L_C）</strong>：H_C 與神經末梢受體結合 → 毒素內吞入囊泡 → 釋出 L_C 至胞內 → <strong>L_C 切割 SNARE 蛋白</strong>（依毒素型別切割不同 SNARE）→ 阻止融合複合體組裝 → <strong>抑制 ACh 釋放 → 肌肉麻痺</strong>。</p></div></div>
+<h2 id="achr-isoformsfig-114">乙醯膽鹼受體的三種異構型（AChR Isoforms，Fig 11.4）</h2>
+<p>AChR 為五聚體，圍繞中央陽離子通道；不同次單元組成決定其電生理特性與對肌鬆劑的敏感度：</p>
+<table>
+<thead>
+<tr>
+<th>異構型</th>
+<th>次單元組成</th>
+<th>通道特性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>成熟／接合型（mature / junctional）</strong></td>
+<td>2×α1 ＋ β1 ＋ δ ＋ <strong>ε</strong></td>
+<td><strong>高傳導度、開放時間短</strong>（去極化時高振幅電流）</td>
+</tr>
+<tr>
+<td><strong>不成熟／接合外／胎兒型（immature / extrajunctional / fetal）</strong></td>
+<td>2×α1 ＋ β1 ＋ δ ＋ <strong>γ</strong>（故稱 γ-subunit receptor）</td>
+<td><strong>低傳導度、開放時間長</strong>（低振幅電流）</td>
+</tr>
+<tr>
+<td><strong>神經元型 α7（α7 AChR，肌肉中）</strong></td>
+<td>5×<strong>α7</strong></td>
+<td>快速、快速衰減的內向電流</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>以 <strong>ε 取代 γ</strong> 即由低傳導型轉為<strong>快速門控、高傳導型</strong>。</li>
+<li>三型去極化事件皆<strong>不受 muscarinic 拮抗劑 atropine 影響</strong>，但<strong>對 α-bungarotoxin 與肌鬆劑敏感</strong>（阻斷電流）；肌鬆劑對三型的親和力不同，<strong>α7 AChR 對阻斷最不敏感</strong>。</li>
+</ul>
+<div class="callout callout-caution" style="background:#fbe9e7;border-left:4px solid #bf360c"><div class="callout-title" style="color:#bf360c"><span class="callout-icon">🚫</span> 臨床意義：接合外受體上調（up-regulation）</div><div class="callout-body"><p>燒傷、去神經（denervation）、長期制動、重症肌無力症候群等情況下，<strong>不成熟 γ-型與 α7 型接合外受體增生</strong>：
+- <strong>Succinylcholine → 危險性高鉀血症</strong>（大量接合外受體去極化）。
+- <strong>非去極化型 NMBD 產生阻抗（resistance）</strong>，需較高劑量。</p></div></div>
 <h2 id="_1">臨床整合</h2>
 <ul>
 <li>高安全邊際解釋了為何<strong>小劑量 NMBD 無臨床效果</strong>，以及為何<strong>拮抗藥（sugammadex、neostigmine）</strong>在受體佔用率仍偏高時即可逆轉阻斷。</li>
@@ -61,8 +127,9 @@
 <ul>
 <li><a href="./nmbd-pharmacokinetics.html" class="wiki-link">nmbd-pharmacokinetics</a> — NMBD 的 onset / duration / 效價與 buffered diffusion</li>
 <li><a href="./neuromuscular-blockade-reversal.html" class="wiki-link">neuromuscular-blockade-reversal</a> — TOF 臨床測試靈敏度/特異度、拮抗藥</li>
+<li><a href="./neuromuscular-monitoring.html" class="wiki-link">neuromuscular-monitoring</a> — TOF ratio 與臨床恢復</li>
 <li><a href="./autonomic-nervous-system.html" class="wiki-link">autonomic-nervous-system</a> — 膽鹼性傳遞與 muscarinic 受體</li>
-<li><a href="./malignant-hyperthermia.html" class="wiki-link">malignant-hyperthermia</a></li>
+<li><a href="./malignant-hyperthermia.html" class="wiki-link">malignant-hyperthermia</a> — succinylcholine 與高鉀風險</li>
 </ul>
     <div id="backlinks-section">
       <div class="bl-header">🔗 Backlinks</div>
@@ -81,9 +148,9 @@
   </div>
 </div>
 
-<script>window.WIKI_V="02f67cbf";</script>
+<script>window.WIKI_V="e64fff5a";</script>
 <script src="https://d3js.org/d3.v7.min.js"></script>
-<script src="./assets/wiki.js?v=02f67cbf"></script>
-<script src="./assets/search.js?v=02f67cbf"></script>
+<script src="./assets/wiki.js?v=e64fff5a"></script>
+<script src="./assets/search.js?v=e64fff5a"></script>
 </body>
 </html>

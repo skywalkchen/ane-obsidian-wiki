@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinical Research — 麻醉學 Wiki</title>
+  <link rel="stylesheet" href="./assets/style.css?v=e64fff5a">
+</head>
+<body data-page="clinical-research">
+
+<div id="sidebar">
+  <div class="sidebar-header">
+    <div class="sidebar-brand"><a href="./index.html">🫀 麻醉學 Wiki</a></div>
+    <input type="text" id="search-input" placeholder="搜尋頁面…">
+  </div>
+  <div id="tag-panel"></div>
+  <nav id="page-nav"></nav>
+</div>
+
+<div id="main-wrap">
+  <div id="content">
+    <div class="page-meta"><span class="meta-type">concept</span><span class="meta-miller">Miller Ch. 86</span><span class="meta-tag">guidelines</span><span class="meta-tag">miller-ch86</span></div>
+    <h1 id="clinical-research">Clinical Research</h1>
+<p>麻醉臨床決策日益仰賴證據，但醫學文獻的品質與其被二次詮釋（secondary sources）的方式差異極大。理解研究設計、統計詮釋與同儕審查的侷限，是正確解讀文獻、避免被低品質或不當結論誤導的基礎。</p>
+<h2 id="_1">核心重點</h2>
+<ul>
+<li><strong>文獻取得管道多元</strong>：從 PubMed 索引的原始文獻，到面向專業人員的次級來源，再到大眾媒體與社群媒體——品質參差。</li>
+<li><strong>文獻品質差異大</strong>：原始研究的品質，以及被蒸餾成次級資訊的詮釋方式，都可能失真。</li>
+<li><strong>傳統「證據金字塔」已不足</strong>：無法有效反映快速演進、形式多樣的醫學知識體對臨床照護的影響。</li>
+<li><strong>研究設計決定結論強度</strong>：理解一項研究的設計，才能判斷其結論的強度與適用範圍。</li>
+<li><strong>品質評估工具</strong>：不同研究設計各有評估工具，由 <strong>EQUATOR Network</strong> 維護（如 CONSORT、STROBE、PRISMA 等），協助判讀研究品質。</li>
+<li><strong>統計詮釋常被誤用</strong>：統計分析在原始研究中普遍，但對統計結果——尤其是機率值（<strong>P 值</strong>）——的解讀廣泛被誤解與濫用。</li>
+<li><strong>同儕審查有盲點</strong>：嚴謹的同儕審查雖是原始文獻的標誌，仍有難以察覺的陷阱，包括<strong>掠奪性期刊（predatory journals）</strong>與審查者不當行為（reviewer misconduct）。</li>
+<li><strong>科學誠信</strong>：辨識與糾正科學不當行為，對維持公眾對科學的信任至關重要。</li>
+</ul>
+<div class="callout callout-tip" style="background:#f1f8e9;border-left:4px solid #2e7d32"><div class="callout-title" style="color:#2e7d32"><span class="callout-icon">💡</span> 臨床珍珠</div><div class="callout-body"><p>評讀一篇麻醉文獻時，先問三件事：<strong>研究設計</strong>（決定證據層級與因果推論強度）、<strong>對應的報告指引</strong>（EQUATOR：RCT→CONSORT、觀察性→STROBE、系統性回顧→PRISMA）、以及<strong>P 值的正確意義</strong>（統計顯著 ≠ 臨床重要，且非「假設為真的機率」）。對過於乾淨或來源可疑的結果保持警覺（掠奪性期刊）。</p></div></div>
+<h2 id="_2">相關頁面</h2>
+<ul>
+<li><a href="./perioperative-cardiac-risk.html" class="wiki-link">perioperative-cardiac-risk</a> — 風險指數源自臨床研究與驗證世代</li>
+<li><a href="./perioperative-pulmonary-risk.html" class="wiki-link">perioperative-pulmonary-risk</a> — ARISCAT 等風險模型的證據基礎</li>
+</ul>
+    <div id="backlinks-section">
+      <div class="bl-header">🔗 Backlinks</div>
+      <div id="backlinks-list"></div>
+    </div>
+  </div>
+</div>
+
+<button id="graph-btn" title="顯示關聯圖">◎</button>
+<div id="graph-overlay" class="hidden">
+  <div id="graph-container">
+    <div id="graph-title">Knowledge Graph</div>
+    <button id="graph-close">✕</button>
+    <svg id="graph-svg"></svg>
+    <div id="graph-legend"></div>
+  </div>
+</div>
+
+<script>window.WIKI_V="e64fff5a";</script>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script src="./assets/wiki.js?v=e64fff5a"></script>
+<script src="./assets/search.js?v=e64fff5a"></script>
+</body>
+</html>
